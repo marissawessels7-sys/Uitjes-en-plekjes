@@ -1,4 +1,4 @@
-# Uitjes en plekjes v1.10
+# Uitjes en plekjes v1.11
 
 Deze versie is gebaseerd op het teruggevonden HTML-bestand v1.4 van 3 december 2026. De online GitHub-versie was v1.2 bij de controle op 15 december 2026. De broncode v1.10 is gepubliceerd op de main-branch en opnieuw gecontroleerd. De live GitHub Pages-versie v1.10 is op 15 december 2026 op de telefoon van de eigenaar bevestigd.
 
@@ -24,7 +24,7 @@ Live v1.10, Leaflet, JSON-herstel en PDOK zijn op de telefoon bevestigd. De werk
 
 ## Adreszoeken vanaf v1.8
 
-De app controleert straatnaam, huisnummer, huisletter en postcode bij PDOK. Onzekere resultaten blijven zonder kaartpositie. Na importeren of wijzigen worden reistijden opnieuw berekend met de tijdelijke GPS-locatie. De nieuwste browserexport bevat 123 records en 68 van 70 kaartposities; een privé-herstelbestand met drie gecorrigeerde wandelstartpunten heeft 123 records en 71 van 71 opgeslagen posities. Het is nog niet op de telefoon geïmporteerd. De oudere kaartlabels zijn nagekeken; tien exacte pins blijven onbevestigd. De eetkeuzes en menu's zijn bewust niet verder gewijzigd.
+De app controleert straatnaam, huisnummer, huisletter en postcode bij PDOK. Onzekere resultaten blijven zonder kaartpositie. Na importeren of wijzigen worden reistijden opnieuw berekend met de tijdelijke GPS-locatie. De laatste echte browserexport bevestigt 123 records en 71 van 71 opgeslagen kaartposities, inclusief drie gecorrigeerde wandelstartpunten. De aanvullende kaartcontrole van 16 oudere labels ondersteunt zeven adresvarianten en één restaurantlocatie op ongeveer 5 m van de bestaande pin; acht blijven onvoldoende onderbouwd. Een adresvariant is geen onafhankelijk exact coördinaat. De eetkeuzes en menu's zijn bewust niet verder gewijzigd.
 
 Vanaf v1.9 worden ontbrekende of afwijkende postcodes geweigerd en dienstfouten apart geteld. De website en PDOK zijn op de telefoon bevestigd; rechtstreekse externe verzoeken blijven in de uitvoeromgeving geblokkeerd.
 
@@ -33,3 +33,6 @@ Meerdere CSV's tegelijk selecteren. Alle bestanden worden vooraf geparseerd; bij
 
 ## Eindcontrole gegevens en routefuncties (15 december 2026)
 De daadwerkelijke browserexport na PDOK is privé veiliggesteld. De drie gecorrigeerde wandelstartpunten en de zestien adrescontroles staan in de private eindcontroleset. 123 unieke IDs en identiteiten, 71 groepen, CSV 53/70, 71/71 gesimuleerde reistijden (25+25+21), alle 71 navigatielinks, filters en foutafhandeling zijn getest op de echte v1.10-functies. De GPS-vertrekpositie en reistijden blijven buiten de back-up. De test gebruikt gesimuleerde antwoorden; live OSRM en Maps-opening zijn niet bevestigd. Zie STATUS.md en de privé-eindcontrole.
+
+## v1.11 — kaartbronlabels en controle
+Een fout in de opstartlus gaf per ongeluk toestemming voor overschrijven via een array-index. v1.11 behoudt bestaande labels en posities bij opstarten, en labels bij identieke CSV-coördinaten. Handmatige positiecorrecties en gevonden PDOK-posities synchroniseren de coördinaatvelden van alle items op hetzelfde adres. Restaurantkaartjes hebben een knop Adres controleren: alleen een exacte PDOK-match wordt aangeboden, bij een afwijkende positie is expliciete bevestiging vereist, bij geen match of dienstfout blijft de pin staan. De bron wordt getoond. De routeplanner meldt onbereikbare bestemmingen apart. 15 geautomatiseerde regressiechecks op de werkelijke functies met de 123 records zijn geslaagd, inclusief 71 gesimuleerde reistijden en navigatielinks, geen echte live OSRM-test. De nieuwste gebruikersback-up is al veiliggesteld; geen herimport nodig. Een extra privé-back-up met herstelde bronlabels is optioneel en mag niet zonder nieuwe gegevenscontrole worden geïmporteerd.
