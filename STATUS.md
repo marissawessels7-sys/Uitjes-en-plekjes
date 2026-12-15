@@ -6,7 +6,7 @@
 - Repository: https://github.com/marissawessels7-sys/Uitjes-en-plekjes (openbaar).
 - GPS alleen in tijdelijk geheugen, geen vast vertrekadres, CSV-merge en export, automatische herberekening, strikte PDOK-adrescontrole.
 - 53 restaurantvermeldingen en 70 wandelroutes in de private dataset; 14 unieke wandelstartpunten en 52 restaurantadressen missen opgeslagen coördinaten.
-- Actuele v1.9-broncodeback-up en privéback-up op Drive opgeslagen en SHA-256 gecontroleerd. De privéback-up bevat de 123 CSV-records, geen actuele browser-JSON.
+- Actuele v1.10-broncodeback-up en privéback-up op Drive opgeslagen en SHA-256 gecontroleerd. De privéback-up bevat de 123 CSV-records, geen actuele browser-JSON.
 - Actuele CSV's staan in Gegevens; negen overdrachtsbestanden in Documentatie. Vijf vervangen oude bestanden zijn naar de Drive-prullenbak verplaatst; definitieve verwijdering en onbekende kopieën niet bevestigd.
 
 ## Open taken in volgorde
@@ -16,7 +16,8 @@
 - [x] Nieuwe v1.9 CSV/broncode-back-up maken, integriteit en upload verifiëren; vijf vervangen oude bestanden naar de prullenbak verplaatsen.
 - [ ] Werkelijke browser-JSON exporteren en veilig testen; alleen mogelijk met toegang tot de gebruikersbrowser.
 - [x] CSV-workflow: meerdere bestanden tegelijk importeren en persoonlijke gegevens standaard beschermen; volledige importlogica met 123 records getest.
-- [ ] v1.10-broncodeback-up en privéback-up op Drive maken, verifiëren en documentatie synchroniseren.
+- [x] v1.10-broncodeback-up en privéback-up op Drive gemaakt en SHA-256 geverifieerd.
+- [ ] Actuele documentatie naar Drive synchroniseren.
 
 ## Uitgesteld door eigenaar
 Eetprofiel, resterende eetkeuzes en menuonderzoek. Niet wijzigen totdat de eigenaar dit hervat.
@@ -25,3 +26,5 @@ Eetprofiel, resterende eetkeuzes en menuonderzoek. Niet wijzigen totdat de eigen
 Eerdere tests: gesimuleerde GPS/OSRM, import/herimport van 123 records, privacy-export, adresvergelijking en JavaScript-syntaxis. Chromium-test op mobiele breedte en import/herimport van 123 records eerder geslaagd. Geen volledige live mobiele verificatie. Geen letterlijk huisadres gevonden in onderzochte versies; onbekende kopieën en Git-caches zijn niet gegarandeerd opgeschoond. Geen coördinaten gokken. Werk STATUS.md na iedere fase bij.
 
 V1.10: tests van de importfuncties met de actuele 123 CSV-records geslaagd, inclusief herimport, vervangen, favorieten, bezoekstatus, behoud 15 routecoördinaten en JSON-serialisatie. Geen volledige live browserinterface- of hersteltest.
+
+Live Pages en PDOK opnieuw geprobeerd op 15 december 2026: niet toegankelijk vanuit de webtool. Geen push-workflowruns teruggegeven voor de v1.10-codecommit. Dit bewijst niet dat de website offline is. Werkelijke bestemmingscoördinaten en mobiele eindtest blijven open.
