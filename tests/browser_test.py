@@ -79,11 +79,13 @@ class Harness(unittest.TestCase):
             """)
         if sync:
             self.context.add_init_script("""
+                globalThis.oauthPrompts = [];
                 globalThis.google = {accounts:{oauth2:{
                     hasGrantedAllScopes:()=>true,
-                    initTokenClient:({callback})=>({requestAccessToken:()=>callback({
-                        access_token:'SYNTHETIC_TOKEN', expires_in:3600
-                    })})
+                    initTokenClient:({callback})=>({requestAccessToken:(config)=>{
+                        globalThis.oauthPrompts.push(config.prompt);
+                        callback({access_token:'SYNTHETIC_TOKEN', expires_in:3600});
+                    }})
                 }}};
             """)
         self.page = self.context.new_page()
@@ -327,6 +329,43 @@ class Harness(unittest.TestCase):
         expect(p.locator("#syncRead")).to_be_enabled()
         self.assertEqual(self.patches, 1, "Conflict mag niets overschrijven")
         self.assertNotIn("TEST externe wijziging", json.dumps(self.storage()))
+        self.assertNotIn("SYNTHETIC_TOKEN", p.evaluate("JSON.stringify(localStorage)"))
+
+    def test_simulated_reconnect(self):
+        self.open(sync=True)
+        self.fixtures()
+        p = self.page
+        p.locator("#syncPanel summary").click()
+        p.locator("#syncClient").fill("synthetic-test.apps.googleusercontent.com")
+        p.locator("#syncConnect").click()
+        expect(p.locator("#syncStatus")).to_contain_text("Gesynchroniseerd")
+        expect(p.locator("#syncConnect")).to_be_enabled()
+        self.assertEqual(p.evaluate("oauthPrompts"), ["select_account"])
+        original = self.remote
+        p.locator("#syncConnect").click()
+        expect(p.locator("#syncStatus")).to_contain_text("Gesynchroniseerd")
+        expect(p.locator("#syncConnect")).to_be_enabled()
+        self.assertEqual(p.evaluate("oauthPrompts"), ["select_account"])
+        p.reload(wait_until="load")
+        self.count("8 items", "6 plekken")
+        expect(p.locator("#syncStatus")).to_contain_text("Verbind Google")
+        self.assertEqual(p.evaluate("oauthPrompts"), [])
+        p.locator("#syncPanel summary").click()
+        p.locator("#syncNow").click()
+        expect(p.locator("#syncStatus")).to_contain_text("Gesynchroniseerd")
+        expect(p.locator("#syncConnect")).to_be_enabled()
+        self.assertEqual(p.evaluate("oauthPrompts"), [""])
+        p.evaluate("syncExpiry = Date.now() - 1")
+        p.locator("#syncNow").click()
+        expect(p.locator("#syncStatus")).to_contain_text("Gesynchroniseerd")
+        expect(p.locator("#syncConnect")).to_be_enabled()
+        self.assertEqual(p.evaluate("oauthPrompts"), ["", ""])
+        p.locator("#syncAccount").click()
+        expect(p.locator("#syncStatus")).to_contain_text("Gesynchroniseerd")
+        expect(p.locator("#syncConnect")).to_be_enabled()
+        self.assertEqual(p.evaluate("oauthPrompts"), ["", "", "select_account"])
+        self.assertEqual(self.patches, 0)
+        self.assertEqual(self.remote, original)
         self.assertNotIn("SYNTHETIC_TOKEN", p.evaluate("JSON.stringify(localStorage)"))
 
     def test_live_mobile_and_desktop(self):

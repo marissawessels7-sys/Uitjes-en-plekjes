@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.13 – 15 december 2026
+- Hergebruik geldige Drive-toegang; bij herverbinden met bestaand bestand geen geforceerde accountkeuze. Nu synchroniseren kan ook opnieuw verbinden. Expliciete accountkeuze blijft mogelijk.
+- Geen permanente tokens, ruimere scopes, gegevenswijzigingen of andere URL. Google kan nog interactie vereisen. Eerste live OAuth en handmatige synchronisatie v1.12 na bestandsverplaatsing bevestigd; v1.13 live aanmeldgemak nog te testen.
+
+
 ## v1.12 – 15 december 2026
 - Aanklikbare eetlegenda met vier categorieën en reset.
 - Optionele automatische Drive-upload na lokaal opslaan, beperkte drive.file-scope, conflictstop, token uitsluitend in geheugen. Vereist een eigen OAuth-webclient-ID. 11 technische checks geslaagd; live v1.12 bevestigd op telefoon en via CI; live OAuth nog niet bevestigd. Zie SYNC.md.
