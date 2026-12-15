@@ -2,6 +2,8 @@
 
 ## v1.10 – 15 december 2026
 
+- Latere eindcontrole zonder broncodewijziging: live JSON-herstel en zes exacte PDOK-matches bevestigd; privé-herstelset met drie gecorrigeerde wandelstartpunten opgebouwd (123 items, 71 groepen met posities). 16 oudere adreslabels beoordeeld; 10 exacte pins blijven onzeker. Gesimuleerde routefuncties, filters en alle navigatielinks geslaagd; werkelijke routeplanner en Maps-opening op telefoon nog niet bevestigd.
+
 - Meerdere CSV-bestanden tegelijkertijd importeren, met voorafgaande validatie.
 - Persoonlijke beoordelingen en bezoekstatussen standaard beschermen; overschrijven is opt-in.
 - Bij vervangen maximaal één bestand per categorie.
