@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.9 – 15 december 2026
+
+- Exacte postcode vereist bij automatische adresherkenning.
+- Dienstfouten en ontbrekende exacte adresmatches apart weergegeven.
+- JavaScript-syntaxis en drie gesimuleerde adresvergelijkingen gecontroleerd.
+- Live website en PDOK niet bereikbaar vanuit de webcontrole; geen coördinaten geschat.
+
 ## v1.8 – 15 december 2026
 
 - PDOK-adreszoekfunctie controleert straat, huisnummer, huisletter en postcode voordat een positie wordt overgenomen.
