@@ -1,6 +1,6 @@
-# Uitjes en plekjes v1.8
+# Uitjes en plekjes v1.9
 
-Deze versie is gebaseerd op het teruggevonden HTML-bestand v1.4 van 3 december 2026. De online GitHub-versie was v1.2 bij de controle op 15 december 2026. De broncode v1.8 is gepubliceerd op de main-branch en opnieuw gecontroleerd. De GitHub Pages-deployment moet afzonderlijk worden gecontroleerd.
+Deze versie is gebaseerd op het teruggevonden HTML-bestand v1.4 van 3 december 2026. De online GitHub-versie was v1.2 bij de controle op 15 december 2026. De broncode v1.9 is gepubliceerd op de main-branch en opnieuw gecontroleerd. De GitHub Pages-deployment moet afzonderlijk worden gecontroleerd.
 
 ## Gebruik en migratie
 
@@ -25,3 +25,5 @@ Nog niet geverifieerd: live GitHub Pages-publicatie, live routeplanner en Leafle
 ## Adreszoeken vanaf v1.8
 
 De app controleert straatnaam, huisnummer, huisletter en postcode bij PDOK. Onzekere resultaten blijven zonder kaartpositie. Na importeren of wijzigen worden reistijden opnieuw berekend met de tijdelijke GPS-locatie. De actuele privé-CSV's bevatten nog 14 unieke wandelstartpunten en 52 restaurantadressen zonder opgeslagen coördinaten. Live PDOK en GitHub Pages konden niet extern worden gecontroleerd. De eetkeuzes en menu's zijn bewust niet verder gewijzigd.
+
+Vanaf v1.9 worden ontbrekende of afwijkende postcodes geweigerd en dienstfouten apart geteld. De live website en PDOK waren op 15 december niet bereikbaar vanuit de beschikbare webcontrole. Echte mobiele tests blijven nodig.
