@@ -17,3 +17,8 @@
 - Controleer bij CSV-batchimport voorafgaande validatie van alle bestanden, maximaal één bestand per categorie bij vervangen en standaardbescherming van ingevulde persoonlijke velden.
 - Controleer bij routeverzoeken de batchgrens (25), null-duur, HTTP-fout, tijdelijke GPS en juiste bestemmingsparameter voor alle groepen. Wandelroutes navigeren op coördinaten, restaurants op adres. Geen vaste origin-parameter.
 - Geslaagd 15 december 2026: 123 unieke records, 71 groepen, 53/70 CSV, JSON-cleanDB, gesimuleerde routes (25+25+21), 71 gegenereerde navigatielinks en filters. Echte GPS/reistijden en het openen van Maps op de telefoon afzonderlijk controleren.
+
+## Aanvullende regressies v1.11
+- Voer test_regression.cjs uit met index.html en optioneel een privé-JSON-back-up. 15 checks geslaagd op 15 december 2026 met de 123 records. Test actual source functions, niet live diensten.
+- Controleer behoud bronlabels bij opstarten, gelijke coördinaten, numerieke index; synchronisatie raw-coördinaten bij positiecorrectie. Test geen match, bevestiging weigeren, accepteren en dienstfout.
+- Controleer routebatches, null-duurmelding, HTTP-fout, filters, navigatielinks en afwezigheid van vertrek-GPS/reistijdcache in opslag. Test daadwerkelijke app afzonderlijk op mobiel.
