@@ -19,7 +19,7 @@
 ## Gegevens
 - De gebruiker en ChatGPT vullen CSV-bestanden aan. De app hoeft niet zelf restaurants, wandelroutes of menukaarten te onderzoeken.
 - Gebruik Restaurantjes.csv en Looproutes.csv. Bewaar bestaande velden, menucontrole, persoonlijke statussen en routecoördinaten. Lege velden zijn onbekend, geen verzonnen informatie.
-- Bij samenvoegen: werk herkenbare bestaande regels bij; behoud bestaande niet-lege gegevens wanneer de import een leeg veld heeft; behoud favorieten; vermijd dubbele regels. Gebruik expliciet vervangen voor een volledige, gecontroleerde categorie-import. Bewaar een back-up vóór een vervangende import.
+- Bij samenvoegen: werk herkenbare bestaande regels bij; behoud bestaande niet-lege gegevens wanneer de import een leeg veld heeft; behoud favorieten; vermijd dubbele regels. Ingevulde persoonlijke beoordelingen en bezoekstatussen zijn standaard beschermd tegen overschrijven, ook door niet-lege importvelden; overschrijven is uitsluitend opt-in. Gebruik expliciet vervangen voor een volledige, gecontroleerde categorie-import. Bewaar een back-up vóór een vervangende import.
 - Controleer bij menuonderzoek de werkelijke menukaart, bron en controledatum; categoriseer lunch/diner op passende bevestigde gerechten.
 - Verander alleen routecoördinaten wanneer een startpunt is geverifieerd.
 
@@ -28,3 +28,5 @@
 - Houd STATUS.md en CHANGELOG.md bij iedere afgeronde fase actueel. Synchroniseer de documentatie naar de private Drive-projectmap als de koppeling dat ondersteunt; meld mislukte synchronisatie.
 - Menuonderzoek en nieuwe eetkeuzes zijn uitgesteld totdat de eigenaar deze expliciet hervat. Werk technische taken ondertussen zelfstandig af.
 - Rapporteer alleen uitgevoerde wijzigingen en werkelijk uitgevoerde tests als gereed. Een GitHub-commit is geen bewijs van een geslaagde live deployment.
+
+- Controleer bij wandelstartpunten de routekleur én afstand en gebruik een gepubliceerde parkeerplaats/startpuntcoördinaat in plaats van een willekeurig huisadres. Houd onzekere oude kaartlabels herkenbaar; geen coördinaten gokken. Een ondersteunde adresvariant is niet automatisch bewijs voor een exacte kaartpin.
