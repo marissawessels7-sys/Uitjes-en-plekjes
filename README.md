@@ -1,4 +1,4 @@
-# Uitjes en plekjes v1.11
+# Uitjes en plekjes v1.12
 
 Deze versie is gebaseerd op het teruggevonden HTML-bestand v1.4 van 3 december 2026. De online GitHub-versie was v1.2 bij de controle op 15 december 2026. De broncode v1.10 is gepubliceerd op de main-branch en opnieuw gecontroleerd. De live GitHub Pages-versie v1.10 is op 15 december 2026 op de telefoon van de eigenaar bevestigd.
 
@@ -14,7 +14,7 @@ Geef locatietoestemming wanneer de browser daarom vraagt; zonder toestemming bli
 - Alleen nieuwe regels toevoegen laat herkenbare bestaande regels ongemoeid. Categorie vervangen vraagt bevestiging en is bedoeld voor gecontroleerde volledige imports; maak vooraf een back-up.
 - Exporteer Restaurantjes.csv en Looproutes.csv vanuit de app. Reistijden en benoemde vertrekpuntvelden worden verwijderd. De app behoudt persoonlijke beoordelingen en bezoektijden in de gebruikersgegevens.
 - Download via Back-up downloaden een opgeschoonde JSON-back-up van de eigen appgegevens en bewaar die in een privémap. Het ZIP-bestand met deze release bevat alleen de broncode en documentatie, niet de persoonlijke database.
-- GitHub Pages is openbaar. De app leest vooralsnog lokaal geïmporteerde bestanden, niet automatisch publieke CSV's; persoonlijke gegevens blijven daardoor buiten de repository. Er is geen automatische Google Drive-synchronisatie.
+- GitHub Pages is openbaar. De app leest vooralsnog lokaal geïmporteerde bestanden, niet automatisch publieke CSV's; persoonlijke gegevens blijven daardoor buiten de repository. Vanaf v1.12 is optionele Google Drive-synchronisatie mogelijk na eigen OAuth-configuratie; zie SYNC.md.
 
 ## Verificatie en openstaande punten
 
@@ -36,3 +36,6 @@ De daadwerkelijke browserexport na PDOK is privé veiliggesteld. De drie gecorri
 
 ## v1.11 — kaartbronlabels en controle
 Een fout in de opstartlus gaf per ongeluk toestemming voor overschrijven via een array-index. v1.11 behoudt bestaande labels en posities bij opstarten, en labels bij identieke CSV-coördinaten. Handmatige positiecorrecties en gevonden PDOK-posities synchroniseren de coördinaatvelden van alle items op hetzelfde adres. Restaurantkaartjes hebben een knop Adres controleren: alleen een exacte PDOK-match wordt aangeboden, bij een afwijkende positie is expliciete bevestiging vereist, bij geen match of dienstfout blijft de pin staan. De bron wordt getoond. De routeplanner meldt onbereikbare bestemmingen apart. 15 geautomatiseerde regressiechecks op de werkelijke functies met de 123 records zijn geslaagd, inclusief 71 gesimuleerde reistijden en navigatielinks, geen echte live OSRM-test. De nieuwste gebruikersback-up is al veiliggesteld; geen herimport nodig. Een extra privé-back-up met herstelde bronlabels is optioneel en mag niet zonder nieuwe gegevenscontrole worden geïmporteerd.
+
+## v1.12 — Drive en eetlegenda
+De eetlegenda onder de kaart bevat aanklikbare filters Lunch, Diner, Lunch én diner en Overige restaurants, met de bestaande kleuren. Tik opnieuw of op Alle eetplekken om te wissen. De optionele Drive-koppeling werkt lokaal-eerst, via beperkte drive.file-toestemming. Zie [SYNC.md](SYNC.md) voor eenmalige OAuth-configuratie, herstel, conflicten en beperkingen. Live verbinding nog niet bevestigd.
