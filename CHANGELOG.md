@@ -64,3 +64,6 @@
 - JSON-back-up bevat bestemmingen, gegevens en instellingen, geen GPS-vertrekpunt of routecache.
 - Exportnamen Restaurantjes.csv en Looproutes.csv.
 - Browsertests met fictieve gegevens geslaagd; broncode gepubliceerd en via GitHub-leescontrole geverifieerd; live browsertest nog open.
+
+## Ontwikkelgereedschap (15 december 2026, appversie ongewijzigd)
+- Playwright/Chromium-regressietests en afzonderlijke publieke Pages-controle voorbereid, met synthetische data en gecontroleerde externe antwoorden. Geen wijziging in index.html of gebruikersdata. Zie TESTPLAN.md; CI-resultaat nog niet bevestigd.

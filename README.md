@@ -39,3 +39,6 @@ Een fout in de opstartlus gaf per ongeluk toestemming voor overschrijven via een
 
 ## v1.12 — Drive en eetlegenda
 De eetlegenda onder de kaart bevat aanklikbare filters Lunch, Diner, Lunch én diner en Overige restaurants, met de bestaande kleuren. Tik opnieuw of op Alle eetplekken om te wissen. De optionele Drive-koppeling werkt lokaal-eerst, via beperkte drive.file-toestemming. Zie [SYNC.md](SYNC.md) voor eenmalige OAuth-configuratie, herstel, conflicten en beperkingen. Live verbinding nog niet bevestigd.
+
+## Automatische browsertests
+Open de tab Actions, workflow Browsercontroles. De twee jobs testen broncode en publieke Pages-HTML met fictieve gegevens in een schone Chromium-context. Push naar main/test/** of Run workflow. Screenshots zijn korte tijd beschikbaar in de workflow-artifacts en bevatten uitsluitend testdata; kaarttegels zijn placeholders. Zie TESTPLAN.md voor reikwijdte en beperkingen. Geen toegang tot de echte telefoonbrowser, Google-account of privégegevens.

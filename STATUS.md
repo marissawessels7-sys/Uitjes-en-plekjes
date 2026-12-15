@@ -60,3 +60,6 @@ GPS en reistijden blijven in tijdelijk geheugen. Geen privédata gepubliceerd. E
 - 11 geautomatiseerde checks op daadwerkelijke functies met gesimuleerde Drive-antwoorden: aanmaken, bijwerken, geen overbodige upload, conflict, gedeeld bestand, verlopen token, maaltijdcategorieën, filtercontrols, tokenuitsluiting, privacy via cleanDB en selectie op eettype. JavaScript-syntaxis geslaagd.
 - OAuth-client-ID en eigenaarstoestemming nog vereist; geen actieve koppeling of live Google-bestand bevestigd. Eén bewerkend apparaat tegelijk; geen gegarandeerde atomaire conflictcontrole. Google-toestemming bij heropenen/verlopen opnieuw aanvragen. Zie SYNC.md.
 - Geen wijziging in restaurant- of wandelgegevens, eetprofiel of menu. Eerdere routevoorselectie en ontbrekende startcoördinaten/rijtijden blijven open.
+
+## Automatische browsercontroles (15 december 2026)
+Playwright/Chromium-testinrichting voorbereid op aparte testbranch, met broncode- en live-job, uitsluitend synthetische gegevens. Geen appversiewijziging, geen privédata. Eerste CI-uitvoering en eventuele merge naar main nog te bevestigen. Live v1.12 is door de eigenaar op Android bevestigd, evenals werking van Lunch en Diner; overige categorieën/reset, volledige reistijdverwerking en echte OAuth nog apart te bevestigen. Zie TESTPLAN.md. Geen extra betaald runnergebruik.
