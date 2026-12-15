@@ -12,3 +12,8 @@
 - Commit en lees de broncode terug; controleer werkelijke GitHub Pages-versie apart.
 - Test live PDOK/OSRM en Leaflet op HTTPS, mobiel en desktop; bij ontbrekende toegang expliciet open laten.
 - Controleer privéback-up en documentatiesynchronisatie. Noteer testdatum, omgeving, bewijs en openstaande beperkingen in STATUS.md.
+
+## Aanvullende regressies v1.10
+- Controleer bij CSV-batchimport voorafgaande validatie van alle bestanden, maximaal één bestand per categorie bij vervangen en standaardbescherming van ingevulde persoonlijke velden.
+- Controleer bij routeverzoeken de batchgrens (25), null-duur, HTTP-fout, tijdelijke GPS en juiste bestemmingsparameter voor alle groepen. Wandelroutes navigeren op coördinaten, restaurants op adres. Geen vaste origin-parameter.
+- Geslaagd 15 december 2026: 123 unieke records, 71 groepen, 53/70 CSV, JSON-cleanDB, gesimuleerde routes (25+25+21), 71 gegenereerde navigatielinks en filters. Echte GPS/reistijden en het openen van Maps op de telefoon afzonderlijk controleren.
