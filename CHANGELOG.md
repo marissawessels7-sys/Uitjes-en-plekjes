@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.12 – 15 december 2026
+- Aanklikbare eetlegenda met vier categorieën en reset.
+- Optionele automatische Drive-upload na lokaal opslaan, beperkte drive.file-scope, conflictstop, token uitsluitend in geheugen. Vereist een eigen OAuth-webclient-ID. 11 technische checks geslaagd; live OAuth/Pages nog niet bevestigd. Zie SYNC.md.
+
 ## v1.11 – 15 december 2026
 
 - Fix opstartlus: een array-index mag geen toestemming zijn om kaartcoördinaten en bronlabels te overschrijven. Identieke CSV-coördinaten behouden het bestaande label.
