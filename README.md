@@ -1,6 +1,6 @@
-# Uitjes en plekjes v1.9
+# Uitjes en plekjes v1.10
 
-Deze versie is gebaseerd op het teruggevonden HTML-bestand v1.4 van 3 december 2026. De online GitHub-versie was v1.2 bij de controle op 15 december 2026. De broncode v1.9 is gepubliceerd op de main-branch en opnieuw gecontroleerd. De GitHub Pages-deployment moet afzonderlijk worden gecontroleerd.
+Deze versie is gebaseerd op het teruggevonden HTML-bestand v1.4 van 3 december 2026. De online GitHub-versie was v1.2 bij de controle op 15 december 2026. De broncode v1.10 is gepubliceerd op de main-branch en opnieuw gecontroleerd. De GitHub Pages-deployment moet afzonderlijk worden gecontroleerd.
 
 ## Gebruik en migratie
 
@@ -27,3 +27,6 @@ Nog niet geverifieerd: live GitHub Pages-publicatie, live routeplanner en Leafle
 De app controleert straatnaam, huisnummer, huisletter en postcode bij PDOK. Onzekere resultaten blijven zonder kaartpositie. Na importeren of wijzigen worden reistijden opnieuw berekend met de tijdelijke GPS-locatie. De actuele privé-CSV's bevatten nog 14 unieke wandelstartpunten en 52 restaurantadressen zonder opgeslagen coördinaten. Live PDOK en GitHub Pages konden niet extern worden gecontroleerd. De eetkeuzes en menu's zijn bewust niet verder gewijzigd.
 
 Vanaf v1.9 worden ontbrekende of afwijkende postcodes geweigerd en dienstfouten apart geteld. De live website en PDOK waren op 15 december niet bereikbaar vanuit de beschikbare webcontrole. Echte mobiele tests blijven nodig.
+
+## CSV-workflow v1.10
+Meerdere CSV's tegelijk selecteren. Alle bestanden worden vooraf geparseerd; bij vervangen maximaal één bestand per categorie. Ingevulde persoonlijke beoordelingen en bezoekstatussen blijven standaard behouden; expliciet aanvinken staat overschrijven toe. De importlogica is getest met de 123 bestaande records, inclusief herimport, vervanging, favorieten, 15 bestaande routecoördinaten en JSON-serialisatie. Live browserinterface nog niet getest.
