@@ -13,9 +13,10 @@
 - [ ] Werkelijke PDOK-coördinaten aanvullen, alleen exacte matches; bestaande gecorrigeerde punten behouden.
 - [x] Live Pages v1.10, kaart en GPS-locatie bevestigd via gebruikersscreenshots.
 - [ ] Werkelijke reistijden en routeplanner controleren.
-- [ ] Mobiele eindtest en migratie van echte browsergegevens, inclusief export/herstel.
+- [x] Mobiele migratie en herstel van echte browsergegevens bevestigd; resterende functionele eindtests open.
 - [x] Nieuwe v1.9 CSV/broncode-back-up maken, integriteit en upload verifiëren; vijf vervangen oude bestanden naar de prullenbak verplaatsen.
-- [ ] Werkelijke browser-JSON exporteren en veilig testen; alleen mogelijk met toegang tot de gebruikersbrowser.
+- [x] Originele browser-JSON privé veiliggesteld; herstelvoorstel live geïmporteerd.
+- [ ] Nieuwe browser-JSON na adreszoeken privé veiligstellen.
 - [x] CSV-workflow: meerdere bestanden tegelijk importeren en persoonlijke gegevens standaard beschermen; volledige importlogica met 123 records getest.
 - [x] v1.10-broncodeback-up en privéback-up op Drive gemaakt en SHA-256 geverifieerd.
 - [x] Negen documentatiebestanden op Drive gesynchroniseerd vóór deze statusupdate.
@@ -32,3 +33,6 @@ Live Pages en PDOK opnieuw geprobeerd op 15 december 2026: niet toegankelijk van
 
 ## Mobiele verificatie — 15 december 2026
 Gebruikersscreenshots tonen live v1.10, actuele GPS-locatie, geladen Leaflet-kaart en nieuwe CSV-interface. Lokale browser: 122 items, 69 plekken, 64 op kaart, 5 zonder kaartpositie. Drive-CSV's bevatten 123 records en minder coördinaten. Eerst echte browser-JSON veiligstellen en vergelijken; geen vervangende import uitvoeren. Routeberekening en adreszoekresultaat nog niet bevestigd.
+
+## Live hersteltest — 15 december 2026
+Gebruiker heeft het private JSON-herstelvoorstel daadwerkelijk geïmporteerd. Screenshots bevestigen 'Back-up hersteld', 123 items, 70 plekken, 62 kaartposities, kleuren en kaartweergave. Adreszoeken meldt 6 gevonden, 2 geen exacte match, 0 dienstfouten; verwachte nieuwe dekking 68/70. Nieuwe browserexport nodig om exacte resterende adressen en opgeslagen coördinaten te verifiëren. Werkelijke reistijden, navigatie, filters, 16 eerder twijfelachtige labels en ABC-beoordeling nog te controleren. Geen privédata publiceren.
