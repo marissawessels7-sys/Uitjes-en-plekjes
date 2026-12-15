@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.8 – 15 december 2026
+
+- PDOK-adreszoekfunctie controleert straat, huisnummer, huisletter en postcode voordat een positie wordt overgenomen.
+- Ongeldige kaartposities worden opnieuw aangeboden voor adreszoeken.
+- Vijf gesimuleerde adresvergelijkingstests en JavaScript-syntaxiscontrole geslaagd.
+- Werkelijke coördinaten en live mobiele werking nog niet bevestigd.
+
+## v1.7 – 15 december 2026
+
+- Reistijden automatisch vernieuwen na CSV-import, adreszoeken en handmatig wijzigen van bestemmingen.
+- Geen nieuwe GPS-aanvraag nodig bij wijzigingen in bestemmingen.
+- Verouderde lopende routeberekeningen worden genegeerd.
+- Syntaxis en vernieuwingslogica getest.
+
 ## v1.6 – 15 december 2026
 
 - Restaurantsoort toegevoegd om afzonderlijke vermeldingen op hetzelfde adres te behouden.
