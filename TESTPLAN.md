@@ -31,3 +31,6 @@ Workflow `.github/workflows/browser-tests.yml`, script `tests/browser_test.py`. 
 
 ## v1.13
 Test gesimuleerde Google-aanmelding: eerste koppeling select_account, geldige token hergebruiken zonder OAuth-aanvraag, na herladen geen automatische popup, Nu synchroniseren met bestaande koppeling gebruikt lege prompt, verlopen token idem, Ander account kiezen gebruikt select_account; geen overbodige PATCH en geen token in opslag. Behoud bestaande conflict- en privacyregressies. Live Google-interactie alleen op eigen apparaat te bevestigen.
+
+## Aanvullende synchronisatietest (16 december 2026)
+Browsertest test_simulated_settings_sync_roundtrip: wijzig markergrootte 26 naar 44 via echte UI, automatische PATCH zonder handmatige sync, behoud alle overige velden, externe wijziging terug naar 26, conflictstop, annuleren, bewust cloudherstel met gedownloade en lokale herstelkopie, geen onbedoelde PATCH, herstel blijft na herladen behouden. Alleen synthetische gegevens en gesimuleerde Google-diensten. Geen toegang tot echte telefoon of OAuth; echte apparaattest afzonderlijk. CI-resultaat nog te verifiëren.

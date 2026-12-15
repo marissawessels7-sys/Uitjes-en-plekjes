@@ -331,6 +331,68 @@ class Harness(unittest.TestCase):
         self.assertNotIn("TEST externe wijziging", json.dumps(self.storage()))
         self.assertNotIn("SYNTHETIC_TOKEN", p.evaluate("JSON.stringify(localStorage)"))
 
+    def test_simulated_settings_sync_roundtrip(self):
+        self.open(sync=True)
+        self.fixtures()
+        p = self.page
+        # Fictieve begininstelling, nog voordat Google verbonden is.
+        p.locator("#settingsBtn").click()
+        p.locator("#pinSize").select_option("26")
+        p.locator("#closeSettings").click()
+        p.locator("#syncPanel summary").click()
+        p.locator("#syncClient").fill("synthetic-test.apps.googleusercontent.com")
+        p.locator("#syncConnect").click()
+        expect(p.locator("#syncStatus")).to_contain_text("Gesynchroniseerd")
+        expect(p.locator("#syncConnect")).to_be_enabled()
+        initial = json.loads(self.remote)
+        self.assertEqual(initial["settings"]["size"], 26)
+        # Gebruiker verandert uitsluitend markergrootte; geen handmatige sync.
+        p.locator("#settingsBtn").click()
+        p.locator("#pinSize").select_option("44")
+        p.locator("#closeSettings").click()
+        for _ in range(100):
+            if self.patches == 1:
+                break
+            p.wait_for_timeout(100)
+        self.assertEqual(self.patches, 1)
+        expect(p.locator("#syncStatus")).to_contain_text("Gesynchroniseerd")
+        expect(p.locator("#syncConnect")).to_be_enabled()
+        uploaded = json.loads(self.remote)
+        expected = json.loads(json.dumps(initial))
+        expected["settings"]["size"] = 44
+        self.assertEqual(uploaded, expected)
+        self.assertEqual(self.storage()["settings"]["size"], 44)
+        # Externe bewerker zet de oorspronkelijke instelling terug.
+        self.remote = p.evaluate("(data) => JSON.stringify(data, null, 2)", initial)
+        p.locator("#syncNow").click()
+        expect(p.locator("#syncStatus")).to_contain_text("Cloudbestand wijkt af")
+        expect(p.locator("#syncRead")).to_be_enabled()
+        self.assertEqual(self.patches, 1)
+        self.assertEqual(self.storage()["settings"]["size"], 44)
+        # Annuleren bewaart alle lokale data en laat conflict staan.
+        p.once("dialog", lambda dialog: dialog.dismiss())
+        p.locator("#syncRead").click()
+        self.assertEqual(self.storage()["settings"]["size"], 44)
+        expect(p.locator("#syncRead")).to_be_enabled()
+        # Bewust laden: controleer download EN opgeslagen herstelkopie.
+        p.once("dialog", lambda dialog: dialog.accept())
+        with p.expect_download() as dl:
+            p.locator("#syncRead").click()
+        self.assertEqual(json.loads(dl.value.path().read_text(encoding="utf-8")), uploaded)
+        expect(p.locator("#syncStatus")).to_contain_text("Gesynchroniseerd")
+        expect(p.locator("#syncConnect")).to_be_enabled()
+        backup = p.evaluate("(key) => JSON.parse(localStorage.getItem(key + '-drive-sync-v1-before-restore'))", KEY)
+        self.assertEqual(backup, uploaded)
+        self.assertEqual(self.storage(), initial)
+        self.assertEqual(json.loads(self.remote), initial)
+        self.assertEqual(self.patches, 1, "Externe cloudversie mag niet worden overschreven")
+        p.locator("#settingsBtn").click()
+        expect(p.locator("#pinSize")).to_have_value("26")
+        p.locator("#closeSettings").click()
+        p.reload(wait_until="load")
+        self.assertEqual(self.storage(), initial)
+        self.count("8 items", "6 plekken")
+
     def test_simulated_reconnect(self):
         self.open(sync=True)
         self.fixtures()
