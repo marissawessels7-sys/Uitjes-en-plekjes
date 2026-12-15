@@ -1,6 +1,7 @@
 # Projectstatus — 15 december 2026
 
 ## Actueel
+- Broncode v1.12 gepubliceerd (commit 2aca8fceac2645110cce7d746f563f330cf417ab; blob 5715cb1270d840cb410e0b2b184b3cc443c39f6d). Drive-koppeling is optioneel en nog niet live geautoriseerd; eetlegenda toegevoegd. De eerdere v1.11-regels hieronder zijn historische context.
 - Broncode v1.11 op main; commit ad9ac11eeab7dbb2fb5d32804e3bd16ad12ce119, HTML-blob 478970ab25e14b25600b0c5b2e366532d760f731. Code na publicatie teruggelezen. Live Pages v1.11 niet onafhankelijk bevestigd; eerder v1.10 wel live bevestigd.
 - Webapp: https://marissawessels7-sys.github.io/Uitjes-en-plekjes/
 - Repository: https://github.com/marissawessels7-sys/Uitjes-en-plekjes (openbaar). Geen privé-CSV, JSON, persoonlijke beoordelingen of vertrekgegevens publiceren.
@@ -54,3 +55,8 @@ GPS en reistijden blijven in tijdelijk geheugen. Geen privédata gepubliceerd. E
 - Privé in Gegevens / Rijtijdcontrole 2026-12-15: deelresultaten met alle 103 startlocaties, 515 Google Maps-links en afzonderlijke bronreferenties; referentievertrekpunten met openbare coördinaten; zelfstandige HTML-controlepagina met de 103 startpunten vooraf geladen, bouwscript en testresultaten. De 70 bekende coördinaatparen kunnen in vier batches worden berekend vanuit vijf openbare referentiepunten; de andere 33 startpunten blijven zonder automatische meting. De HTML gebruikt gratis OSRM met FOSSGIS-fallback en vereist geen GPS-toestemming of sleutel. Geen privédata gepubliceerd. Bestaande appcode en browserdata ongewijzigd.
 - Node-tests geslaagd voor CSV-inlezen, aantallen 103/258/70, grenswaarden in seconden, OF-criterium, onbekende waarden, gesimuleerd matrixantwoord en foutafhandeling. Live routeberekening via de controlepagina niet bevestigd; browser kan externe diensten of lokaal HTML blokkeren. Bij geen antwoord blijft een resultaat onbekend. Plaatsreferentie is geen woonadres of exact startpunt van de eigenaar.
 - Open: werkelijke route-uitkomsten op de bekende bestemmingscoördinaten, exacte coördinaten van 33 startlocaties, en uiteindelijke selectie. Geen import totdat de selectie is onderbouwd; eetprofiel/menuonderzoek ongemoeid.
+
+## v1.12 — Drive-synchronisatie en eetlegenda
+- 11 geautomatiseerde checks op daadwerkelijke functies met gesimuleerde Drive-antwoorden: aanmaken, bijwerken, geen overbodige upload, conflict, gedeeld bestand, verlopen token, maaltijdcategorieën, filtercontrols, tokenuitsluiting, privacy via cleanDB en selectie op eettype. JavaScript-syntaxis geslaagd.
+- OAuth-client-ID en eigenaarstoestemming nog vereist; geen actieve koppeling of live Google-bestand bevestigd. Eén bewerkend apparaat tegelijk; geen gegarandeerde atomaire conflictcontrole. Google-toestemming bij heropenen/verlopen opnieuw aanvragen. Zie SYNC.md.
+- Geen wijziging in restaurant- of wandelgegevens, eetprofiel of menu. Eerdere routevoorselectie en ontbrekende startcoördinaten/rijtijden blijven open.
