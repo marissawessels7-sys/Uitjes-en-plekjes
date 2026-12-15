@@ -1,6 +1,6 @@
-# Uitjes en plekjes v1.6
+# Uitjes en plekjes v1.8
 
-Deze versie is gebaseerd op het teruggevonden HTML-bestand v1.4 van 3 december 2026. De online GitHub-versie was v1.2 bij de controle op 15 december 2026. De broncode v1.6 is gepubliceerd op de main-branch en opnieuw gecontroleerd. De GitHub Pages-deployment moet afzonderlijk worden gecontroleerd.
+Deze versie is gebaseerd op het teruggevonden HTML-bestand v1.4 van 3 december 2026. De online GitHub-versie was v1.2 bij de controle op 15 december 2026. De broncode v1.8 is gepubliceerd op de main-branch en opnieuw gecontroleerd. De GitHub Pages-deployment moet afzonderlijk worden gecontroleerd.
 
 ## Gebruik en migratie
 
@@ -21,3 +21,7 @@ Geef locatietoestemming wanneer de browser daarom vraagt; zonder toestemming bli
 JavaScript-syntaxis is gecontroleerd. De browserlogica is getest met fictieve bestemmingen, GPS-coördinaten en een gesimuleerd OSRM-antwoord: migratie van oude gegevens, berekende reistijden, CSV-samenvoegen, behoud van voorkeuren, CSV-export, schone JSON-back-up, wissen van GPS en geweigerde locatietoestemming. Geen JavaScript-fouten in deze tests.
 
 Nog niet geverifieerd: live GitHub Pages-publicatie, live routeplanner en Leaflet-kaart, werkelijk mobiel gedrag en migratie van de feitelijke gebruikersdatabase. De actuele privé-CSV's zijn teruggevonden en opgeschoond. Import en herimport met de volledige dataset zijn getest: 53 restaurantvermeldingen, 70 wandelroutes, inclusief twee afzonderlijke restaurantvermeldingen op hetzelfde adres en de 15 wandelroutes met eerder gecorrigeerde coördinaten. De vier gecorrigeerde startpunten zijn behouden, niet opnieuw ter plaatse geverifieerd. Menuonderzoek is gedeeltelijk bijgewerkt; niet bevestigde gerechten blijven herkenbaar als zodanig. De Git-geschiedenis en onderzochte Drive-broncode bevatten geen letterlijk huisadres; onbekende kopieën, caches en niet-geïnspecteerde gegevens kunnen niet worden gegarandeerd opgeschoond.
+
+## Adreszoeken vanaf v1.8
+
+De app controleert straatnaam, huisnummer, huisletter en postcode bij PDOK. Onzekere resultaten blijven zonder kaartpositie. Na importeren of wijzigen worden reistijden opnieuw berekend met de tijdelijke GPS-locatie. De actuele privé-CSV's bevatten nog 14 unieke wandelstartpunten en 52 restaurantadressen zonder opgeslagen coördinaten. Live PDOK en GitHub Pages konden niet extern worden gecontroleerd. De eetkeuzes en menu's zijn bewust niet verder gewijzigd.
