@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.10 – 15 december 2026
+
+- Meerdere CSV-bestanden tegelijkertijd importeren, met voorafgaande validatie.
+- Persoonlijke beoordelingen en bezoekstatussen standaard beschermen; overschrijven is opt-in.
+- Bij vervangen maximaal één bestand per categorie.
+- Volledige importlogica getest met 53 restaurants en 70 wandelroutes: herimport zonder duplicaten, categorie vervangen, behoud favorieten en 15 routecoördinaten, JSON-serialisatie en teruglezen.
+- Live browserinterface nog niet geverifieerd.
+
 ## v1.9 – 15 december 2026
 
 - Exacte postcode vereist bij automatische adresherkenning.
