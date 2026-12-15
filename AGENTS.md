@@ -33,3 +33,6 @@
 
 ## Kaartbronlabels vanaf v1.11
 Bewaar bestaande kaartlabels bij opstarten en bij identieke CSV-coördinaten. Alleen expliciet overschrijven mag een afwijkend punt vervangen. Synchroniseer raw-coördinaatvelden bij handmatige of PDOK-positiecorrecties. Controleer bestaande restaurantpins alleen op expliciet verzoek via de exacte PDOK-match, bevestig afwijkende resultaten, en laat bestaande pins bij dienstfouten of geen match staan. Publiceer nooit persoonlijke dataset of bronlabelback-up. Verwar opgeslagen posities, ondersteunde adresvarianten en onafhankelijk geverifieerde coördinaten niet.
+
+## v1.12
+Behoud lokale opslag en optionele beperkte Drive OAuth-toestemming. Nooit tokens/geheimen of privégegevens publiceren. Geen cloudoverschrijving bij waargenomen verschil; één bewerkend apparaat tegelijk. Houd SYNC.md actueel. Claim geen live koppeling zonder bewijs.
