@@ -1,7 +1,7 @@
 # Projectstatus — 15 december 2026
 
 ## Actueel
-- Broncode v1.9 op main; HTML-blob 5734d9b09c2f8c7fd930d7dc2f1187c0fe41fcea.
+- Broncode v1.10 op main; HTML-blob fefcd9858164e13325c2b31bdeda938f25aa1fa1.
 - Webapp: https://marissawessels7-sys.github.io/Uitjes-en-plekjes/
 - Repository: https://github.com/marissawessels7-sys/Uitjes-en-plekjes (openbaar).
 - GPS alleen in tijdelijk geheugen, geen vast vertrekadres, CSV-merge en export, automatische herberekening, strikte PDOK-adrescontrole.
@@ -15,10 +15,13 @@
 - [ ] Mobiele eindtest en migratie van echte browsergegevens, inclusief export/herstel.
 - [x] Nieuwe v1.9 CSV/broncode-back-up maken, integriteit en upload verifiëren; vijf vervangen oude bestanden naar de prullenbak verplaatsen.
 - [ ] Werkelijke browser-JSON exporteren en veilig testen; alleen mogelijk met toegang tot de gebruikersbrowser.
-- [ ] CSV-workflow verbeteren zonder private gegevens openbaar te maken.
+- [x] CSV-workflow: meerdere bestanden tegelijk importeren en persoonlijke gegevens standaard beschermen; volledige importlogica met 123 records getest.
+- [ ] v1.10-broncodeback-up en privéback-up op Drive maken, verifiëren en documentatie synchroniseren.
 
 ## Uitgesteld door eigenaar
 Eetprofiel, resterende eetkeuzes en menuonderzoek. Niet wijzigen totdat de eigenaar dit hervat.
 
 ## Bewijs en grenzen
 Eerdere tests: gesimuleerde GPS/OSRM, import/herimport van 123 records, privacy-export, adresvergelijking en JavaScript-syntaxis. Chromium-test op mobiele breedte en import/herimport van 123 records eerder geslaagd. Geen volledige live mobiele verificatie. Geen letterlijk huisadres gevonden in onderzochte versies; onbekende kopieën en Git-caches zijn niet gegarandeerd opgeschoond. Geen coördinaten gokken. Werk STATUS.md na iedere fase bij.
+
+V1.10: tests van de importfuncties met de actuele 123 CSV-records geslaagd, inclusief herimport, vervangen, favorieten, bezoekstatus, behoud 15 routecoördinaten en JSON-serialisatie. Geen volledige live browserinterface- of hersteltest.
