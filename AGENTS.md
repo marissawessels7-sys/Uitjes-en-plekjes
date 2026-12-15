@@ -30,3 +30,6 @@
 - Rapporteer alleen uitgevoerde wijzigingen en werkelijk uitgevoerde tests als gereed. Een GitHub-commit is geen bewijs van een geslaagde live deployment.
 
 - Controleer bij wandelstartpunten de routekleur én afstand en gebruik een gepubliceerde parkeerplaats/startpuntcoördinaat in plaats van een willekeurig huisadres. Houd onzekere oude kaartlabels herkenbaar; geen coördinaten gokken. Een ondersteunde adresvariant is niet automatisch bewijs voor een exacte kaartpin.
+
+## Kaartbronlabels vanaf v1.11
+Bewaar bestaande kaartlabels bij opstarten en bij identieke CSV-coördinaten. Alleen expliciet overschrijven mag een afwijkend punt vervangen. Synchroniseer raw-coördinaatvelden bij handmatige of PDOK-positiecorrecties. Controleer bestaande restaurantpins alleen op expliciet verzoek via de exacte PDOK-match, bevestig afwijkende resultaten, en laat bestaande pins bij dienstfouten of geen match staan. Publiceer nooit persoonlijke dataset of bronlabelback-up. Verwar opgeslagen posities, ondersteunde adresvarianten en onafhankelijk geverifieerde coördinaten niet.
