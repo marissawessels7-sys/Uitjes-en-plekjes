@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.11 – 15 december 2026
+
+- Fix opstartlus: een array-index mag geen toestemming zijn om kaartcoördinaten en bronlabels te overschrijven. Identieke CSV-coördinaten behouden het bestaande label.
+- Synchroniseer coördinaatvelden van alle records op een adres na een handmatige of PDOK-positiecorrectie. Toon kaartbron en bied afzonderlijke exacte PDOK-controle bij restaurants aan, zonder afwijkende pin automatisch te vervangen.
+- Meld onbereikbare bestemmingen in routeplannerstatus. 15 regressiechecks geslaagd op echte functies met gesimuleerde diensten en de 123 records. Live Pages v1.11 en werkelijke OSRM/navigatie nog niet bevestigd.
+- Private bronlabelback-up gereconstrueerd zonder wijziging van coördinaten, records of instellingen. Aanvullende kaartcontrole: 7 adresvarianten ondersteund, 1 nabij gelegen onafhankelijk restaurantpunt, 8 onvoldoende onderbouwd.
+
 ## v1.10 – 15 december 2026
 
 - Latere eindcontrole zonder broncodewijziging: live JSON-herstel en zes exacte PDOK-matches bevestigd; privé-herstelset met drie gecorrigeerde wandelstartpunten opgebouwd (123 items, 71 groepen met posities). 16 oudere adreslabels beoordeeld; 10 exacte pins blijven onzeker. Gesimuleerde routefuncties, filters en alle navigatielinks geslaagd; werkelijke routeplanner en Maps-opening op telefoon nog niet bevestigd.
