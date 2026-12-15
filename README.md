@@ -1,2 +1,23 @@
-# Uitjes-en-plekjes
-Looproutes, restaurantjes, museums etc
+# Uitjes en plekjes v1.5
+
+Deze versie is gebaseerd op het teruggevonden HTML-bestand v1.4 van 3 december 2026. De online GitHub-versie was v1.2 bij de controle op 15 december 2026. De broncode v1.5 is gepubliceerd op de main-branch en opnieuw gecontroleerd. De GitHub Pages-deployment moet afzonderlijk worden gecontroleerd.
+
+## Gebruik en migratie
+
+De app blijft op dezelfde GitHub Pages-URL om de bestaande browsergegevens op die oorsprong te behouden. Open de pagina opnieuw. De bestaande lokale database wordt opgeschoond: oude vertrekpunten en reistijden verdwijnen, bestemmingen, favorieten, routegegevens, menu's en instellingen blijven in de browser. Nieuwe GPS-reistijden staan alleen in het tijdelijke geheugen en worden niet in exports opgenomen. De kaart opent zonder vast thuiscentrum.
+
+Geef locatietoestemming wanneer de browser daarom vraagt; zonder toestemming blijven reistijden onbekend. Via Vertrekpunt kan de GPS-locatie opnieuw opgehaald of gewist worden. De openbare OSRM-routeplanner ontvangt bij een routeberekening de vertrek- en bestemmingscoördinaten; de dienst kan verzoeken loggen. De app gebruikt geen actuele verkeersinformatie.
+
+## CSV en back-ups
+
+- Gebruik Samenvoegen om nieuwe en bestaande regels vanuit een CSV te verwerken. Niet-lege geïmporteerde velden vullen of actualiseren bestaande velden; lege velden wissen niets. Dubbele identiteiten worden overgeslagen. Bij meerdere mogelijke matches wordt niet willekeurig één bestaande regel aangepast.
+- Alleen nieuwe regels toevoegen laat herkenbare bestaande regels ongemoeid. Categorie vervangen vraagt bevestiging en is bedoeld voor gecontroleerde volledige imports; maak vooraf een back-up.
+- Exporteer Restaurantjes.csv en Looproutes.csv vanuit de app. Reistijden en benoemde vertrekpuntvelden worden verwijderd. De app behoudt persoonlijke beoordelingen en bezoektijden in de gebruikersgegevens.
+- Download via Back-up downloaden een opgeschoonde JSON-back-up van de eigen appgegevens en bewaar die in een privémap. Het ZIP-bestand met deze release bevat alleen de broncode en documentatie, niet de persoonlijke database.
+- GitHub Pages is openbaar. De app leest vooralsnog lokaal geïmporteerde bestanden, niet automatisch publieke CSV's; persoonlijke gegevens blijven daardoor buiten de repository. Er is geen automatische Google Drive-synchronisatie.
+
+## Verificatie en openstaande punten
+
+JavaScript-syntaxis is gecontroleerd. De browserlogica is getest met fictieve bestemmingen, GPS-coördinaten en een gesimuleerd OSRM-antwoord: migratie van oude gegevens, berekende reistijden, CSV-samenvoegen, behoud van voorkeuren, CSV-export, schone JSON-back-up, wissen van GPS en geweigerde locatietoestemming. Geen JavaScript-fouten in deze tests.
+
+Nog niet geverifieerd: live GitHub Pages-publicatie, live routeplanner en Leaflet-kaart, werkelijk mobiel gedrag en migratie van de feitelijke gebruikersdatabase. De actuele restaurant- en wandel-CSV's zijn niet teruggevonden in GitHub of Drive. De teruggevonden oude wandelspreadsheet bevat slechts 14 routes, dus deze is niet als actuele gegevensbron gebruikt. Restaurantmenuonderzoek en correctie van de vier wandelstartpunten zijn nog niet uitgevoerd. De Git-geschiedenis en onderzochte Drive-broncode bevatten geen letterlijk huisadres; onbekende kopieën, caches en niet-geïnspecteerde gegevens kunnen niet worden gegarandeerd opgeschoond.
