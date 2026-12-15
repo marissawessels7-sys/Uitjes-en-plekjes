@@ -1,9 +1,9 @@
 # Ontwikkelafspraken voor Uitjes en plekjes
 
 ## Werkwijze
-- Ontwikkel de webapp in ChatGPT, voorlopig niet in Codex of Android Studio.
+- Ontwikkel voorlopig in ChatGPT; het project moet overdraagbaar blijven naar Codex, Claude, Gemini en andere AI-ontwikkeltools. Stap alleen op verzoek van de eigenaar over.
 - Gebruik de bestaande GitHub-repository en GitHub Pages; behoud de URL en lokale gegevens.
-- Werk zelfstandig per fase. Vraag alleen om hulp bij noodzakelijke rechten, onomkeerbare keuzes of tests die uitsluitend op het toestel van de gebruiker kunnen worden uitgevoerd.
+- Werk alle uitvoerbare fasen zelfstandig achter elkaar af. Stop niet na een inventarisatie of losse commit. Bij een blokkade: documenteer die en voer alle onafhankelijke taken uit. Vraag alleen hulp bij noodzakelijke rechten, onomkeerbare keuzes of apparaatspecifieke tests.
 - Behoud de bestaande functies, kaart, filters, gerechten per gang, menucontrole, bezoekstatussen en instellingen. Controleer regressies.
 - Maak na iedere afgeronde, geteste fase een duidelijke Git-commit. Publiceer alleen wanneer de benodigde GitHub-schrijfrechten beschikbaar zijn.
 - Werk bij elke stabiele versie de changelog bij. Maak een schone broncodeback-up en documenteer herstel. Bewaar persoonlijke gegevens apart van de openbare broncode.
@@ -22,3 +22,9 @@
 - Bij samenvoegen: werk herkenbare bestaande regels bij; behoud bestaande niet-lege gegevens wanneer de import een leeg veld heeft; behoud favorieten; vermijd dubbele regels. Gebruik expliciet vervangen voor een volledige, gecontroleerde categorie-import. Bewaar een back-up vóór een vervangende import.
 - Controleer bij menuonderzoek de werkelijke menukaart, bron en controledatum; categoriseer lunch/diner op passende bevestigde gerechten.
 - Verander alleen routecoördinaten wanneer een startpunt is geverifieerd.
+
+## Overdracht
+- Lees bij elke nieuwe sessie AGENTS.md, README.md, STATUS.md, CHANGELOG.md, HERSTEL.md en TESTPLAN.md. Controleer de actuele main-branch voordat je schrijft.
+- Houd STATUS.md en CHANGELOG.md bij iedere afgeronde fase actueel. Synchroniseer de documentatie naar de private Drive-projectmap als de koppeling dat ondersteunt; meld mislukte synchronisatie.
+- Menuonderzoek en nieuwe eetkeuzes zijn uitgesteld totdat de eigenaar deze expliciet hervat. Werk technische taken ondertussen zelfstandig af.
+- Rapporteer alleen uitgevoerde wijzigingen en werkelijk uitgevoerde tests als gereed. Een GitHub-commit is geen bewijs van een geslaagde live deployment.
