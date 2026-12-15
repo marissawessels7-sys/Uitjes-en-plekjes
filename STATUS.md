@@ -11,13 +11,14 @@
 
 ## Open taken in volgorde
 - [ ] Werkelijke PDOK-coördinaten aanvullen, alleen exacte matches; bestaande gecorrigeerde punten behouden.
-- [ ] Live Pages-deployment, kaart en routeplanner controleren.
+- [x] Live Pages v1.10, kaart en GPS-locatie bevestigd via gebruikersscreenshots.
+- [ ] Werkelijke reistijden en routeplanner controleren.
 - [ ] Mobiele eindtest en migratie van echte browsergegevens, inclusief export/herstel.
 - [x] Nieuwe v1.9 CSV/broncode-back-up maken, integriteit en upload verifiëren; vijf vervangen oude bestanden naar de prullenbak verplaatsen.
 - [ ] Werkelijke browser-JSON exporteren en veilig testen; alleen mogelijk met toegang tot de gebruikersbrowser.
 - [x] CSV-workflow: meerdere bestanden tegelijk importeren en persoonlijke gegevens standaard beschermen; volledige importlogica met 123 records getest.
 - [x] v1.10-broncodeback-up en privéback-up op Drive gemaakt en SHA-256 geverifieerd.
-- [ ] Actuele documentatie naar Drive synchroniseren.
+- [x] Negen documentatiebestanden op Drive gesynchroniseerd vóór deze statusupdate.
 
 ## Uitgesteld door eigenaar
 Eetprofiel, resterende eetkeuzes en menuonderzoek. Niet wijzigen totdat de eigenaar dit hervat.
@@ -28,3 +29,6 @@ Eerdere tests: gesimuleerde GPS/OSRM, import/herimport van 123 records, privacy-
 V1.10: tests van de importfuncties met de actuele 123 CSV-records geslaagd, inclusief herimport, vervangen, favorieten, bezoekstatus, behoud 15 routecoördinaten en JSON-serialisatie. Geen volledige live browserinterface- of hersteltest.
 
 Live Pages en PDOK opnieuw geprobeerd op 15 december 2026: niet toegankelijk vanuit de webtool. Geen push-workflowruns teruggegeven voor de v1.10-codecommit. Dit bewijst niet dat de website offline is. Werkelijke bestemmingscoördinaten en mobiele eindtest blijven open.
+
+## Mobiele verificatie — 15 december 2026
+Gebruikersscreenshots tonen live v1.10, actuele GPS-locatie, geladen Leaflet-kaart en nieuwe CSV-interface. Lokale browser: 122 items, 69 plekken, 64 op kaart, 5 zonder kaartpositie. Drive-CSV's bevatten 123 records en minder coördinaten. Eerst echte browser-JSON veiligstellen en vergelijken; geen vervangende import uitvoeren. Routeberekening en adreszoekresultaat nog niet bevestigd.
