@@ -19,6 +19,6 @@ De app is een statische GitHub Pages-site. De ChatGPT Drive-koppeling geeft de w
 - Handmatige JSON-back-ups blijven beschikbaar. De eerdere regionale kandidaatbestanden worden niet automatisch geïmporteerd.
 
 ## Verificatie
-JavaScript-syntaxis en 11 functionele checks uitgevoerd met gecontroleerde Drive-antwoorden en echte appfuncties. Live OAuth, aanmaken van het gebruikersbestand op Drive, netwerkfouten op de telefoon en de Pages-deployment moeten nog worden gecontroleerd na configuratie. De synchronisatie is niet reeds actief op het account van de eigenaar.
+JavaScript-syntaxis en 11 functionele checks uitgevoerd met gecontroleerde Drive-antwoorden en echte appfuncties. Live v1.12 Pages is bevestigd op telefoon en in Chromium (run 49618854714). De browsertest van gesimuleerde Drive-aanmaak, upload en conflictstop is geslaagd. Live OAuth, aanmaken van het gebruikersbestand op Drive en netwerkfouten op de telefoon moeten nog worden gecontroleerd na configuratie. De synchronisatie is niet reeds actief op het account van de eigenaar.
 
 Bronnen: https://developers.google.com/identity/oauth2/web/guides/use-token-model ; https://developers.google.com/workspace/drive/api/guides/api-specific-auth ; https://developers.google.com/workspace/drive/api/guides/manage-uploads .

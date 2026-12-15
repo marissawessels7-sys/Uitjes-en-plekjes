@@ -2,7 +2,7 @@
 
 ## v1.12 – 15 december 2026
 - Aanklikbare eetlegenda met vier categorieën en reset.
-- Optionele automatische Drive-upload na lokaal opslaan, beperkte drive.file-scope, conflictstop, token uitsluitend in geheugen. Vereist een eigen OAuth-webclient-ID. 11 technische checks geslaagd; live OAuth/Pages nog niet bevestigd. Zie SYNC.md.
+- Optionele automatische Drive-upload na lokaal opslaan, beperkte drive.file-scope, conflictstop, token uitsluitend in geheugen. Vereist een eigen OAuth-webclient-ID. 11 technische checks geslaagd; live v1.12 bevestigd op telefoon en via CI; live OAuth nog niet bevestigd. Zie SYNC.md.
 
 ## v1.11 – 15 december 2026
 
@@ -66,4 +66,4 @@
 - Browsertests met fictieve gegevens geslaagd; broncode gepubliceerd en via GitHub-leescontrole geverifieerd; live browsertest nog open.
 
 ## Ontwikkelgereedschap (15 december 2026, appversie ongewijzigd)
-- Playwright/Chromium-regressietests en afzonderlijke publieke Pages-controle voorbereid, met synthetische data en gecontroleerde externe antwoorden. Geen wijziging in index.html of gebruikersdata. Zie TESTPLAN.md; CI-resultaat nog niet bevestigd.
+- Playwright/Chromium-regressietests en afzonderlijke publieke Pages-controle ingericht. Run 49618854714 op testbranch: 4 broncodetests en 1 live test geslaagd; live HTML gelijk aan checkout. Alleen synthetische data en gecontroleerde externe antwoorden. Geen wijziging in index.html of gebruikersdata. Main-job maakt na geslaagde broncodetest een schone openbare broncode-ZIP. Zie TESTPLAN.md.

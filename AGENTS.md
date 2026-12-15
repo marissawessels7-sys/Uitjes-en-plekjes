@@ -36,3 +36,6 @@ Bewaar bestaande kaartlabels bij opstarten en bij identieke CSV-coördinaten. Al
 
 ## v1.12
 Behoud lokale opslag en optionele beperkte Drive OAuth-toestemming. Nooit tokens/geheimen of privégegevens publiceren. Geen cloudoverschrijving bij waargenomen verschil; één bewerkend apparaat tegelijk. Houd SYNC.md actueel. Claim geen live koppeling zonder bewijs.
+
+## Automatische browserregressies
+Gebruik de bestaande workflow Browsercontroles en tests/browser_test.py voor wijzigingen. Test eerst op een aparte test/**-branch, lees beide jobresultaten en logs, controleer screenshots indien beschikbaar, publiceer pas stabiele wijzigingen op main. Main controleert live HTML tegen checkout en maakt een broncode-ZIP na geslaagde broncodetest. Alleen synthetische gegevens, fictieve GPS en gesimuleerde externe diensten; geen echte gebruikersdatabase, tokens of privégegevens in openbare testlogs/artifacts. Standaard GitHub-hosted runners, geen betaalde runners, geen Codex/Work vereist. Controleer live OAuth, route-uitkomst en eigen telefoongedrag afzonderlijk. Houd TESTPLAN.md en STATUS.md bij; claim geen afgeronde CI-run voordat status en conclusies zijn teruggelezen.
