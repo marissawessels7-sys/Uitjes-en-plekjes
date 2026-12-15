@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.6 – 15 december 2026
+
+- Restaurantsoort toegevoegd om afzonderlijke vermeldingen op hetzelfde adres te behouden.
+- Voorkom samenvoeging van wandelroutes met gelijke lengte en kleur maar verschillende startpunten.
+- Bestemmingscoördinaten bij CSV-import actualiseren en bij export behouden.
+- Restaurantbezoekstatus direct in de lijst aanpasbaar.
+- Volledige import- en herimporttest met 53 restaurantvermeldingen en 70 wandelroutes geslaagd; 15 eerder gecorrigeerde routecoördinaten behouden.
+- GPS- en privacyregressietests geslaagd met gesimuleerde diensten. Live mobiele verificatie blijft open.
+- Privé-CSV's apart opgeschoond; geen persoonsgegevens in deze release.
+
 ## v1.5 – 15 december 2026 (broncode gepubliceerd)
 
 - Nieuwere v1.4-broncode behouden als basis, inclusief menugroepering en reistijd naast plaatsnaam.
