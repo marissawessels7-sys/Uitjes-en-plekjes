@@ -9,3 +9,6 @@
 7. Maak na een stabiele fase een ZIP van broncode/documentatie en een afzonderlijke privéback-up met actuele CSV's en indien beschikbaar JSON. Controleer bestanden, aantallen en versie vóór het verwijderen van oude kopieën.
 
 Drive-locatie en privébestandslinks staan in de private documentatieset, niet in de openbare repository. De app is nog geen Android-app; APK is niet van toepassing.
+
+## Meest recente gecontroleerde gegevensset
+Gebruik de privé-eindcontroleset (15 december 2026) in Drive, met JSON-herstelbestand, beide CSV's, kaartcontrole en testverslag. Maak vooraf een verse export als de browser sinds de laatste back-up is gewijzigd. JSON-herstel vervangt de lokale database; importeer de CSV's daarna niet opnieuw. Verwacht 123 items, 71 plekken, 71 opgeslagen kaartposities. Tien oudere pins blijven onzeker. De live installatie van deze laatste gegevensset en echte reistijden/navigatie moeten nog op de telefoon worden bevestigd.
