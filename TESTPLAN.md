@@ -22,3 +22,6 @@
 - Voer test_regression.cjs uit met index.html en optioneel een privé-JSON-back-up. 15 checks geslaagd op 15 december 2026 met de 123 records. Test actual source functions, niet live diensten.
 - Controleer behoud bronlabels bij opstarten, gelijke coördinaten, numerieke index; synchronisatie raw-coördinaten bij positiecorrectie. Test geen match, bevestiging weigeren, accepteren en dienstfout.
 - Controleer routebatches, null-duurmelding, HTTP-fout, filters, navigatielinks en afwezigheid van vertrek-GPS/reistijdcache in opslag. Test daadwerkelijke app afzonderlijk op mobiel.
+
+## v1.12
+Test eetlegenda (vier categorieën, reset, combinatie met filters), lokale opslag vóór upload, Drive-bestand aanmaken, bijwerken, onveranderd overslaan, afwijkende cloudversie, gedeeld bestand, tokenverloop, privacyfiltering en herstelkopie. Test live OAuth/Drive en op Android na configuratie; gesimuleerde diensten bewijzen geen live koppeling.
