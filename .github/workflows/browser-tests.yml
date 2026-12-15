@@ -22,7 +22,6 @@ jobs:
       matrix:
         mode: [source, live]
     env:
-      LEAFLET_DIST: ${{ runner.temp }}/uitjes-leaflet/node_modules/leaflet/dist
       REQUIRE_LIVE_MATCH: ${{ github.ref == 'refs/heads/main' && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
@@ -36,6 +35,7 @@ jobs:
           python -m pip install --disable-pip-version-check playwright==1.66.0
           python -m playwright install --with-deps chromium
           npm install --prefix "$RUNNER_TEMP/uitjes-leaflet" --no-save --ignore-scripts --no-audit --no-fund leaflet@1.9.4
+          echo "LEAFLET_DIST=$RUNNER_TEMP/uitjes-leaflet/node_modules/leaflet/dist" >> "$GITHUB_ENV"
       - name: Wacht op publicatie bij main (maximaal circa 4 minuten)
         if: matrix.mode == 'live' && github.ref == 'refs/heads/main'
         run: |

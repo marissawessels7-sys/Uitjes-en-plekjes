@@ -6,7 +6,6 @@ import json
 import os
 import re
 import sys
-import time
 import unittest
 from pathlib import Path
 from urllib.parse import urlparse, parse_qs
@@ -186,6 +185,7 @@ class Harness(unittest.TestCase):
 
     def test_mobile_map_and_filters(self):
         self.open()
+        expect(self.page.locator("#originStatus")).to_contain_text("toestemming geweigerd")
         self.fixtures()
         p = self.page
         p.locator("#mapBtn").click()
