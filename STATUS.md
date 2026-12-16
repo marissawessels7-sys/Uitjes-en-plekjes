@@ -66,3 +66,6 @@ Playwright/Chromium-testinrichting op testbranch geverifieerd. Run 49618854714: 
 
 ## v1.13 – Aanmeldgemak (15 december 2026)
 Eerste echte Drive-aanmaak en handmatige synchronisatie na verplaatsing in de privéprojectmap bevestigd. Eigenaar wil minder Google-aanmeldingen. Hergebruik geldig token en vraag bij bestaande koppeling geen verplichte accountkeuze; Nu synchroniseren kan herverbinden, expliciete accountkeuze blijft mogelijk. Behoud tijdelijk token, beperkte scope, conflictstop en bestands-ID. Geen gegarandeerd volledig stille herverbinding. Automatische upload na werkelijke wijziging en live aanmeldgemak nog te testen. CI-resultaten afzonderlijk controleren.
+
+## Synchronisatievervolg 16 december 2026
+V1.13 live op telefoon bevestigd. Run 49673770840: zes broncodetests en één live test geslaagd, inclusief automatische upload en bewust cloudherstel met herstelkopie (gesimuleerde diensten). Geen echte gegevens gewijzigd. Appversie en index.html ongewijzigd. Echte automatische upload en extern herstel op telefoon nog niet end-to-end bevestigd; geen aparte handmatige regressietest vereist voordat ander werk wordt opgepakt.
