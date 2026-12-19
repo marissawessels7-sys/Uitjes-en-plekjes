@@ -1,7 +1,7 @@
 # Ontwikkelafspraken voor Uitjes en plekjes
 
 ## Werkwijze
-- Ontwikkel voorlopig in ChatGPT; het project moet overdraagbaar blijven naar Codex, Claude, Gemini en andere AI-ontwikkeltools. Stap alleen op verzoek van de eigenaar over.
+- Ontwikkel voorlopig in ChatGPT; houd GitHub en deze documentatie zelfstandig bruikbaar voor Codex (ook met een eigen API-sleutel, zonder ChatGPT-abonnement) en andere ontwikkeltools. Stap alleen op verzoek van de eigenaar over. De app en Drive-sync mogen niet afhankelijk zijn van een AI-dienst; ontwikkel-API-sleutels blijven buiten broncode, repository en appdata. Geen nieuwe betaalde diensten zonder toestemming.
 - Gebruik de bestaande GitHub-repository en GitHub Pages; behoud de URL en lokale gegevens.
 - Werk alle uitvoerbare fasen zelfstandig achter elkaar af. Stop niet na een inventarisatie of losse commit. Bij een blokkade: documenteer die en voer alle onafhankelijke taken uit. Vraag alleen hulp bij noodzakelijke rechten, onomkeerbare keuzes of apparaatspecifieke tests.
 - Behoud de bestaande functies, kaart, filters, gerechten per gang, menucontrole, bezoekstatussen en instellingen. Controleer regressies.
